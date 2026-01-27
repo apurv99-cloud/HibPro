@@ -7,9 +7,9 @@ This is a **learning-focused repository**, where I explored both **core JDBC** a
 
 ---
 
-## 📌 Topics Covered
+##  Topics Covered
 
-### 🔹 JDBC
+### JDBC
 - Establishing database connection using JDBC
 - Executing SQL queries using:
   - Statement
@@ -20,7 +20,7 @@ This is a **learning-focused repository**, where I explored both **core JDBC** a
 
 ---
 
-### 🔹 Hibernate (ORM)
+### Hibernate (ORM)
 - Hibernate configuration using:
   - XML-based configuration
   - Annotation-based configuration
@@ -29,33 +29,33 @@ This is a **learning-focused repository**, where I explored both **core JDBC** a
 
 ---
 
-## 🔗 Hibernate Mapping Implemented
+##  Hibernate Mapping Implemented
 
 I have worked on **all four major types of Hibernate mappings**:
 
-### 1️⃣ One-to-One Mapping
+### 1️ One-to-One Mapping
 - Bidirectional and unidirectional relationships
 - Proper use of `@OneToOne`
 - Cascade types and fetch strategies
 
-### 2️⃣ One-to-Many Mapping
+### 2️ One-to-Many Mapping
 - Parent-child relationship handling
 - Use of `@OneToMany` and `@ManyToOne`
 - Understanding mappedBy concept
 
-### 3️⃣ Many-to-One Mapping
+### 3️ Many-to-One Mapping
 - Foreign key handling
 - Relationship optimization
 - Database normalization concepts
 
-### 4️⃣ Many-to-Many Mapping
+### 4️ Many-to-Many Mapping
 - Join table creation
 - Use of `@ManyToMany`
 - Handling complex relationships efficiently
 
 ---
 
-## 🏷️ Annotations Used
+## Annotations Used
 
 This project makes extensive use of Hibernate & JPA annotations, including but not limited to:
 
@@ -79,7 +79,7 @@ These annotations were used to replace XML-based mappings wherever possible and 
 
 ---
 
-## 🧠 Key Learnings
+## Key Learnings
 
 - Difference between JDBC and Hibernate
 - Why ORM is preferred over raw JDBC in large applications
@@ -89,7 +89,7 @@ These annotations were used to replace XML-based mappings wherever possible and 
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - Java
 - JDBC
@@ -100,7 +100,7 @@ These annotations were used to replace XML-based mappings wherever possible and 
 
 ---
 
-## 🚀 Purpose of This Repository
+## Purpose of This Repository
 
 This repository serves as:
 - A **learning log** of my backend journey
@@ -109,7 +109,7 @@ This repository serves as:
 
 ---
 
-## 📈 Future Scope
+##  Future Scope
 
 - Integrating Hibernate with Spring
 - Migrating this project into a Spring Boot application
@@ -118,7 +118,7 @@ This repository serves as:
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 **Apurv Sinha**  
 B.Tech – Computer Science (Applied Mathematics)  
