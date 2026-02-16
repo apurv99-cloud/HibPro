@@ -7,7 +7,7 @@ This is a **learning-focused repository**, where I explored both **core JDBC** a
 
 ---
 
-##  Topics Covered
+##  Topics Covered:
 
 ### JDBC
 - Establishing database connection using JDBC
